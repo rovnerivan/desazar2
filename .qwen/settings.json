@@ -4,7 +4,8 @@
       "Bash(npm run *)",
       "Bash(pnpm install)",
       "Bash(pnpm run *)",
-      "Bash(del *)"
+      "Bash(del *)",
+      "Bash(copy *)"
     ]
   },
   "$version": 3

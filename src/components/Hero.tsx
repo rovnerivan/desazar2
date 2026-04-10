@@ -2,7 +2,6 @@
 
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import trebolImage from '../../trebol.png';
 
 export const Hero = () => {
   const [isHovered, setIsHovered] = useState(false);
@@ -32,7 +31,7 @@ export const Hero = () => {
         >
           <div className="flex items-center justify-center gap-4 md:gap-6 mb-6">
             <motion.img
-              src={trebolImage}
+              src="/trebol2.png"
               alt="Trébol"
               className="w-16 h-16 md:w-24 md:h-24 lg:w-32 lg:h-32 object-contain"
               initial={{ opacity: 0, scale: 0.8, rotate: -10 }}
